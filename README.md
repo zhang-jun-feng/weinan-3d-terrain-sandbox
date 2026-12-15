@@ -1,3 +1,5 @@
+> **主仓库**：可运行的成品沙盘与工具在 <https://github.com/eturns123-crypto/weinan-3d-terrain-sandbox>（本仓库仅保留文档）
+
 # 渭南 3D 地形沙盘 · Weinan 3D Terrain Sandbox
 
 单文件 WebGL 三维行政区沙盘：真实高程起伏 + 卫星底图 + 行政区高亮 + 星空网格天幕，双击 HTML 即可运行，无需服务器、无需安装。
@@ -58,7 +60,7 @@
 
 一份授权对应一个项目，同一项目改多少次都算一份，不按人头收费。
 
-**购买方式**：在本仓库开一个标题含「商业授权」的 Issue，或 GitHub 私信 [@zhang-jun-feng](https://github.com/zhang-jun-feng)，付款后拿到写明授权范围（项目数、期限、可否再分发）的书面授权。
+**购买方式**：在主仓库开一个标题含「商业授权」的 Issue，或 GitHub 私信 [@eturns123-crypto](https://github.com/eturns123-crypto)，付款后拿到写明授权范围（项目数、期限、可否再分发）的书面授权。
 
 ## 素材与数据说明
 
@@ -66,8 +68,8 @@
 
 ## 版权
 
-Copyright (c) 2026 章军锋 (zhang-jun-feng)
+Copyright (c) 2026 章军锋 (eturns123-crypto)
 
-Required Notice: Copyright 2026 章军锋 (https://github.com/zhang-jun-feng)
+Required Notice: Copyright 2026 章军锋 (https://github.com/eturns123-crypto)
 
 除 `LICENSE` 明确授予的权利外，作者保留全部权利。未经商业授权，不得用于任何商业用途。
